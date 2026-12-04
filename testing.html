@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Тестування: вхідна діагностика, тематичні тести та підсумкове оцінювання з кібербезпеки для учнів 8–9 класів.">
+    <title>Тестування — Безпечна мережа</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">До основного вмісту</a>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Безпечна мережа</a>
+            <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+            <nav class="navigation" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="learning.html">Навчання</a>
+                <a href="practice.html">Практикум</a>
+                <a href="cyberlab.html">Кіберлабораторія</a>
+                <a href="testing.html" class="active">Тестування</a>
+                <a href="guides.html">Пам'ятки</a>
+                <a href="about.html">Про проєкт</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <span class="subtitle">Кроки 1 і 4 маршруту</span>
+                <h1>Тестування</h1>
+                <p>Вхідна діагностика показує стартовий рівень, тематичні тести допомагають закріпити модулі, підсумковий тест оцінює результат за чотирма компонентами. Усе анонімно й без реєстрації.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container" id="testRoot">
+                <div class="filters test-tabs" role="tablist" aria-label="Режими тестування">
+                    <button type="button" class="chip test-tab active" data-pane="entry">1. Вхідна діагностика</button>
+                    <button type="button" class="chip test-tab" data-pane="topics">2. Тематичні тести</button>
+                    <button type="button" class="chip test-tab" data-pane="final">3. Підсумковий тест</button>
+                    <button type="button" class="chip test-tab" data-pane="reflection">4. Лист рефлексії</button>
+                </div>
+                <div class="card test-card" id="paneBox" aria-live="polite"></div>
+
+                <details class="teacher card" id="teacher">
+                    <summary>Для вчителя: зведення за кодами результатів</summary>
+                    <p>Учні можуть показати або продиктувати короткий код результату (він не містить імені). Вставте коди класу (по одному в рядку чи через пробіл) і натисніть «Показати зведення». Обчислення виконується в цьому браузері: без сервера та без імен.</p>
+                    <textarea id="tCodes" rows="5" placeholder="Наприклад: F-15-08-07-09-06-K"></textarea>
+                    <p><button type="button" class="btn" id="tGo">Показати зведення</button> <button type="button" class="btn-ghost" id="tClear">Очистити</button></p>
+                    <div id="tOut"></div>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h3>Безпечна мережа</h3><p>Навчальний вебресурс з інформаційної та кібербезпеки для учнів 8–9 класів.</p></div>
+                <div><h3>Розділи</h3><ul><li><a href="learning.html">Навчання</a></li><li><a href="practice.html">Практикум</a></li><li><a href="cyberlab.html">Кіберлабораторія</a></li><li><a href="testing.html">Тестування</a></li><li><a href="guides.html">Пам'ятки</a></li></ul></div>
+                <div><h3>Потрібна допомога?</h3><ul><li>Національна дитяча «гаряча лінія»: <a href="tel:116111">116 111</a></li><li>Кіберполіція: <a href="https://cyberpolice.gov.ua/" target="_blank" rel="noopener noreferrer">cyberpolice.gov.ua</a></li></ul></div>
+            </div>
+            <p class="footer-bottom">© 2026 Безпечна мережа. Навчайся користуватися інтернетом безпечно.</p>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+    <script src="./js/testing.js"></script>
+</body>
+</html>

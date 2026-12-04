@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Практикум: 12 практичних завдань з кібербезпеки для учнів 8–9 класів.">
+    <title>Практикум — Безпечна мережа</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">До основного вмісту</a>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Безпечна мережа</a>
+            <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+            <nav class="navigation" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="learning.html">Навчання</a>
+                <a href="practice.html" class="active">Практикум</a>
+                <a href="cyberlab.html">Кіберлабораторія</a>
+                <a href="testing.html">Тестування</a>
+                <a href="guides.html">Пам'ятки</a>
+                <a href="about.html">Про проєкт</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <span class="subtitle">Крок 3 маршруту</span>
+                <h1>Практикум</h1>
+                <p>Дванадцять практичних завдань: від паролів і двофакторної автентифікації до квесту «Кіберпатруль» і проєкту для молодших школярів. У кожного є мета, хід виконання, критерії оцінювання й матеріали для друку.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="callout">Завдання 2 і 3 мають демонстраційну частину, яку виконує вчитель на тестових даних. Учні власних паролів і адрес у навчальні сервіси не вводять.</div>
+                <div class="filters" role="group" aria-label="Фільтр за блоками">
+                    <button type="button" class="chip active" data-filter="all">Усі</button><button type="button" class="chip" data-filter="А">А · Облікові записи</button><button type="button" class="chip" data-filter="Б">Б · Мережі, браузер, пошта</button><button type="button" class="chip" data-filter="В">В · Соціальні мережі та інформація</button><button type="button" class="chip" data-filter="Г">Г · Комплексні завдання</button>
+                </div>
+                <p class="hint" id="practiceCount"></p>
+                <div class="task-grid"><a class="task-tile card" href="task-1.html" data-block="А" data-task="1"><span class="tile-num">1</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Скільки коштує пароль?»</h3><div class="tile-badges"><span class="badge">Блок А</span><span class="badge">Практикум із розрахунками</span><span class="badge">⏱ 25 хв</span><span class="badge ok">Учні</span></div><p>Усвідомити залежність стійкості пароля від довжини та складу символів; навчитися створювати парольну фразу.</p></a><a class="task-tile card" href="task-2.html" data-block="А" data-task="2"><span class="tile-num">2</span><span class="tile-done" aria-hidden="true">✓</span><h3>Двофакторна автентифікація</h3><div class="tile-badges"><span class="badge">Блок А</span><span class="badge">Практикум</span><span class="badge">⏱ 20 хв</span><span class="badge warn">Вчитель + учні</span></div><p>Ознайомити з принципом додаткового підтвердження входу та видами факторів автентифікації.</p></a><a class="task-tile card" href="task-3.html" data-block="А" data-task="3"><span class="tile-num">3</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Мій акаунт у безпеці?»</h3><div class="tile-badges"><span class="badge">Блок А</span><span class="badge">Демонстрація та обговорення</span><span class="badge">⏱ 15 хв</span><span class="badge warn">Вчитель + учні</span></div><p>Показати реальність витоків даних і навчити послідовності дій у разі компрометації облікового запису.</p></a><a class="task-tile card" href="task-4.html" data-block="Б" data-task="4"><span class="tile-num">4</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Замочок і не тільки»</h3><div class="tile-badges"><span class="badge">Блок Б</span><span class="badge">Практикум</span><span class="badge">⏱ 25 хв</span><span class="badge ok">Учні</span></div><p>Навчити оцінювати безпеку з’єднання та достовірність адреси сайту.</p></a><a class="task-tile card" href="task-5.html" data-block="Б" data-task="5"><span class="tile-num">5</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Фішинг: знайди ознаки»</h3><div class="tile-badges"><span class="badge">Блок Б</span><span class="badge">Кейс</span><span class="badge">⏱ 30 хв</span><span class="badge ok">Учні</span></div><p>Сформувати вміння розпізнавати фішингові повідомлення та діяти за алгоритмом.</p></a><a class="task-tile card" href="task-6.html" data-block="Б" data-task="6"><span class="tile-num">6</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Публічний Wi-Fi: за і проти»</h3><div class="tile-badges"><span class="badge">Блок Б</span><span class="badge">Ситуаційна задача</span><span class="badge">⏱ 30 хв</span><span class="badge ok">Учні</span></div><p>Оцінити ризики відкритих мереж і сформулювати правила безпечного підключення.</p></a><a class="task-tile card" href="task-7.html" data-block="В" data-task="7"><span class="tile-num">7</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Мій цифровий слід»</h3><div class="tile-badges"><span class="badge">Блок В</span><span class="badge">Аудит власного профілю</span><span class="badge">⏱ 25 хв</span><span class="badge ok">Учні</span></div><p>Усвідомити наслідки публікацій і навчитися налаштовувати приватність.</p></a><a class="task-tile card" href="task-8.html" data-block="В" data-task="8"><span class="tile-num">8</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Кібербулінг: що робити?»</h3><div class="tile-badges"><span class="badge">Блок В</span><span class="badge">Рольова гра</span><span class="badge">⏱ 40 хв</span><span class="badge ok">Учні</span></div><p>Сформувати алгоритм поведінки в ситуації цькування та роль свідка, який не підтримує агресію.</p></a><a class="task-tile card" href="task-9.html" data-block="В" data-task="9"><span class="tile-num">9</span><span class="tile-done" aria-hidden="true">✓</span><h3>«Фейк чи факт?»</h3><div class="tile-badges"><span class="badge">Блок В</span><span class="badge">Дослідження</span><span class="badge">⏱ 35 хв</span><span class="badge ok">Учні</span></div><p>Розвинути навички перевірки достовірності інформації.</p></a><a class="task-tile card" href="task-10.html" data-block="Г" data-task="10"><span class="tile-num">10</span><span class="tile-done" aria-hidden="true">✓</span><h3>Квест «Кіберпатруль»</h3><div class="tile-badges"><span class="badge">Блок Г</span><span class="badge">Командна гра</span><span class="badge">⏱ 45 хв</span><span class="badge ok">Учні</span></div><p>Закріпити вивчене в ігровій формі та розвинути навички співпраці.</p></a><a class="task-tile card" href="task-11.html" data-block="Г" data-task="11"><span class="tile-num">11</span><span class="tile-done" aria-hidden="true">✓</span><h3>Проєкт «Безпека для молодших»</h3><div class="tile-badges"><span class="badge">Блок Г</span><span class="badge">Проєкт</span><span class="badge">⏱ 2 уроки</span><span class="badge ok">Учні</span></div><p>Сформувати вміння створювати власний навчальний продукт для молодших школярів або батьків.</p></a><a class="task-tile card" href="task-12.html" data-block="Г" data-task="12"><span class="tile-num">12</span><span class="tile-done" aria-hidden="true">✓</span><h3>Підсумковий тест і рефлексія</h3><div class="tile-badges"><span class="badge">Блок Г</span><span class="badge">Тестування</span><span class="badge">⏱ 25 хв</span><span class="badge ok">Учні</span></div><p>Діагностувати рівень сформованості навичок за компонентами та спонукати до рефлексії.</p></a></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h3>Безпечна мережа</h3><p>Навчальний вебресурс з інформаційної та кібербезпеки для учнів 8–9 класів.</p></div>
+                <div><h3>Розділи</h3><ul><li><a href="learning.html">Навчання</a></li><li><a href="practice.html">Практикум</a></li><li><a href="cyberlab.html">Кіберлабораторія</a></li><li><a href="testing.html">Тестування</a></li><li><a href="guides.html">Пам'ятки</a></li></ul></div>
+                <div><h3>Потрібна допомога?</h3><ul><li>Національна дитяча «гаряча лінія»: <a href="tel:116111">116 111</a></li><li>Кіберполіція: <a href="https://cyberpolice.gov.ua/" target="_blank" rel="noopener noreferrer">cyberpolice.gov.ua</a></li></ul></div>
+            </div>
+            <p class="footer-bottom">© 2026 Безпечна мережа. Навчайся користуватися інтернетом безпечно.</p>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>

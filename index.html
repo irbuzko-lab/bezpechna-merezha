@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Безпечна мережа — навчальний вебресурс з інформаційної та кібербезпеки для учнів 8–9 класів: теорія, практикум, кіберлабораторія, тестування.">
+    <title>Безпечна мережа — Головна</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">До основного вмісту</a>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Безпечна мережа</a>
+            <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+            <nav class="navigation" aria-label="Основна навігація">
+                <a href="index.html" class="active">Головна</a>
+                <a href="learning.html">Навчання</a>
+                <a href="practice.html">Практикум</a>
+                <a href="cyberlab.html">Кіберлабораторія</a>
+                <a href="testing.html">Тестування</a>
+                <a href="guides.html">Пам'ятки</a>
+                <a href="about.html">Про проєкт</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ВСТУП -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="subtitle">Твоя безпека в інтернеті</span>
+                    <h1>Будь уважним.<br>Будь захищеним.</h1>
+                    <p>
+                        «Безпечна мережа» — навчальний вебресурс для учнів 8–9 класів, який допомагає
+                        безпечно користуватися комп'ютерними мережами та інтернетом. Тут ти опрацюєш теорію,
+                        виконаєш практичні завдання, випробуєш себе в безпечних симуляціях
+                        і перевіриш, як змінилися твої знання.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="testing.html#entry" class="main-button">Почати з діагностики</a>
+                        <a href="#route" class="ghost-button">Мій маршрут</a>
+                    </div>
+                    <p class="hero-note">Діагностика анонімна, займає близько 10 хвилин, а оцінки за неї ніхто не ставить.</p>
+                    <ul class="hero-facts">
+                        <li><b>7</b>тематичних модулів</li>
+                        <li><b>12</b>практичних завдань</li>
+                        <li><b>2</b>тести: вхідний і підсумковий</li>
+                    </ul>
+                </div>
+                <div class="hero-icon" aria-hidden="true"><div class="shield">✓</div></div>
+            </div>
+        </section>
+
+        <!-- НАВЧАЛЬНИЙ МАРШРУТ -->
+        <section class="section" id="route">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Навчальний маршрут</span>
+                    <h2>Чотири кроки до безпечної поведінки</h2>
+                    <p class="section-description">
+                        Маршрут повторює етапи методики навчання: від з'ясування, що ти вже знаєш,
+                        до перевірки результату. Статус кожного кроку змінюється автоматично,
+                        коли ти працюєш в інших розділах сайту.
+                    </p>
+                </div>
+
+                <ol class="home-steps">
+                    <li class="home-step" data-step="1">
+                        <span class="home-step-number">1</span>
+                        <div class="home-step-body">
+                            <h3>Вхідна діагностика</h3>
+                            <p>Коротка анонімна анкета з ситуаціями з життя. Вона показує, що ти вже вмієш, а на що варто звернути увагу.</p>
+                            <a href="testing.html#entry">Пройти діагностику →</a>
+                        </div>
+                        <span class="home-status" data-status="none">не розпочато</span>
+                    </li>
+                    <li class="home-step" data-step="2">
+                        <span class="home-step-number">2</span>
+                        <div class="home-step-body">
+                            <h3>Навчання</h3>
+                            <p>Сім модулів: як працює мережа, паролі, шахрайство й фішинг, соціальні мережі, публічний Wi-Fi, шкідливі програми, достовірність інформації. Після кожного є контрольні запитання.</p>
+                            <a href="learning.html">Перейти до модулів →</a>
+                        </div>
+                        <span class="home-status" data-status="none">не розпочато</span>
+                    </li>
+                    <li class="home-step" data-step="3">
+                        <span class="home-step-number">3</span>
+                        <div class="home-step-body">
+                            <h3>Практика й лабораторія</h3>
+                            <p>Дванадцять практичних завдань за картками та інтерактивні ситуації, у яких можна помилитися без наслідків і зрозуміти чому.</p>
+                            <a href="practice.html">Практикум →</a> &nbsp; <a href="cyberlab.html">Кіберлабораторія →</a>
+                        </div>
+                        <span class="home-status" data-status="none">не розпочато</span>
+                    </li>
+                    <li class="home-step" data-step="4">
+                        <span class="home-step-number">4</span>
+                        <div class="home-step-body">
+                            <h3>Підсумок і рефлексія</h3>
+                            <p>Підсумковий тест, порівняння з вхідною діагностикою та пам'ятки, які можна залишити собі й показати рідним.</p>
+                            <a href="testing.html#final">Підсумковий тест →</a> &nbsp; <a href="guides.html">Пам'ятки →</a>
+                        </div>
+                        <span class="home-status" data-status="none">не розпочато</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- СТАТИСТИКА ПРОХОДЖЕННЯ + ДИНАМІКА -->
+        <section class="section alt" id="stats">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Статистика проходження</span>
+                    <h2>Мій прогрес</h2>
+                    <p class="section-description">
+                        Тут видно, скільки модулів і завдань уже виконано та які результати в тестах.
+                        Реєстрації немає: дані зберігаються лише в цьому браузері на цьому пристрої
+                        й нікуди не надсилаються.
+                    </p>
+                </div>
+
+                <div class="home-stat-grid">
+                    <article class="home-stat">
+                        <h3>Модулі навчання</h3>
+                        <p class="home-stat-value"><span data-stat="modules">0</span> із <span data-total="modules">7</span></p>
+                        <div class="home-bar" role="progressbar" aria-label="Опрацьовано модулів" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="home-bar-fill" data-bar="modules"></div></div>
+                    </article>
+                    <article class="home-stat">
+                        <h3>Практичні завдання</h3>
+                        <p class="home-stat-value"><span data-stat="tasks">0</span> із <span data-total="tasks">12</span></p>
+                        <div class="home-bar" role="progressbar" aria-label="Виконано завдань" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="home-bar-fill" data-bar="tasks"></div></div>
+                    </article>
+                    <article class="home-stat">
+                        <h3>Інтерактиви лабораторії</h3>
+                        <p class="home-stat-value"><span data-stat="labs">0</span> із <span data-total="labs">6</span></p>
+                        <div class="home-bar" role="progressbar" aria-label="Пройдено інтерактивів" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="home-bar-fill" data-bar="labs"></div></div>
+                    </article>
+                    <article class="home-stat">
+                        <h3>Вхідна діагностика</h3>
+                        <p class="home-stat-value" data-result="entry">—</p>
+                        <p class="home-stat-hint" data-level="entry">Ще не пройдена.</p>
+                    </article>
+                    <article class="home-stat">
+                        <h3>Підсумковий тест</h3>
+                        <p class="home-stat-value" data-result="final">—</p>
+                        <p class="home-stat-hint" data-level="final">Ще не пройдений.</p>
+                    </article>
+                    <article class="home-stat">
+                        <h3>Мій рівень</h3>
+                        <p class="home-stat-value" data-result="level">—</p>
+                        <p class="home-stat-hint">Рівні: початковий, середній, достатній, високий. Визначається за підсумковим тестом.</p>
+                    </article>
+                </div>
+
+                <div class="home-dynamics" id="dynamics">
+                    <h3>Динаміка: що змінилося після навчання</h3>
+                    <p class="home-stat-hint" data-dynamics-empty>
+                        Порівняння з'явиться, коли ти пройдеш і вхідну діагностику, і підсумковий тест.
+                        Воно покаже, як змінилися чотири складники: знання про загрози, практичні вміння,
+                        ставлення до безпеки та критичне мислення.
+                    </p>
+                    <div class="home-dyn-rows" hidden>
+                        <div class="home-dyn-row" data-comp="cog"><span class="home-dyn-label">Знання про загрози</span><span class="home-dyn-bars"><span class="home-dyn-bar entry"><i></i><b></b></span><span class="home-dyn-bar final"><i></i><b></b></span></span></div>
+                        <div class="home-dyn-row" data-comp="act"><span class="home-dyn-label">Практичні вміння</span><span class="home-dyn-bars"><span class="home-dyn-bar entry"><i></i><b></b></span><span class="home-dyn-bar final"><i></i><b></b></span></span></div>
+                        <div class="home-dyn-row" data-comp="val"><span class="home-dyn-label">Ставлення й відповідальність</span><span class="home-dyn-bars"><span class="home-dyn-bar entry"><i></i><b></b></span><span class="home-dyn-bar final"><i></i><b></b></span></span></div>
+                        <div class="home-dyn-row" data-comp="ref"><span class="home-dyn-label">Рефлексія та критичне мислення</span><span class="home-dyn-bars"><span class="home-dyn-bar entry"><i></i><b></b></span><span class="home-dyn-bar final"><i></i><b></b></span></span></div>
+                        <p class="home-dyn-legend"><span class="home-key entry"></span>вхідна діагностика <span class="home-key final"></span>підсумок</p>
+                    </div>
+                </div>
+
+                <div class="home-reset">
+                    <button type="button" class="btn btn-danger" id="resetProgress">Скинути мій прогрес</button>
+                    <span>Корисно, якщо за одним комп'ютером працює кілька учнів.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОСНОВИ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Основи кібербезпеки</span>
+                    <h2>Що таке безпечний інтернет?</h2>
+                    <p class="section-description">
+                        Це відповідальне використання цифрових технологій: захист особистої інформації,
+                        вміння розпізнавати загрози в мережі та знання, що робити, якщо щось пішло не так.
+                        Безпека складається не лише з програм, а й із твоїх звичок.
+                    </p>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icon">🔐</div>
+                        <h3>Надійні паролі</h3>
+                        <p>Довгий унікальний пароль для кожного облікового запису та двоетапна перевірка там, де вона доступна. Один пароль на все — це один ключ від усіх дверей.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🛡️</div>
+                        <h3>Захист даних</h3>
+                        <p>Не публікуй адресу, номер школи, фото документів і платіжних карток. Те, що потрапило в мережу, дуже важко видалити назавжди.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🎣</div>
+                        <h3>Фішинг і шахрайство</h3>
+                        <p>Підроблені сайти й «виграші» створені, щоб ти поспішив і ввів дані. Зупинись, перевір адресу та спитай дорослого.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">📶</div>
+                        <h3>Публічний Wi-Fi</h3>
+                        <p>У відкритій мережі інші можуть бачити, що ти робиш. Не заходь у банк і важливі акаунти без захищеного підключення.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">💬</div>
+                        <h3>Спілкування онлайн</h3>
+                        <p>Не всі, хто пише, ті, ким представляються. Не передавай особисте незнайомцям і розкажи дорослому, якщо тобі пишуть щось неприємне.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon">🔎</div>
+                        <h3>Достовірність інформації</h3>
+                        <p>Перш ніж поширювати новину, перевір джерело, дату та чи пишуть про це інші надійні видання.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 ПРАВИЛ -->
+        <section class="section alt" id="tips">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Пам'ятай про головне</span>
+                    <h2>5 правил безпечної мережі</h2>
+                    <p class="section-description">Якщо запам'ятаєш лише п'ять речей, нехай це будуть ці.</p>
+                </div>
+                <div class="tips-list">
+                    <div class="tip"><span>01</span><p>Використовуй надійні та унікальні паролі.</p></div>
+                    <div class="tip"><span>02</span><p>Не переходь за підозрілими посиланнями та не відкривай невідомі файли.</p></div>
+                    <div class="tip"><span>03</span><p>Не передавай нікому свої персональні дані й коди з повідомлень.</p></div>
+                    <div class="tip"><span>04</span><p>Перевіряй достовірність інформації в інтернеті, перш ніж довіряти їй чи поширювати.</p></div>
+                    <div class="tip"><span>05</span><p>Регулярно оновлюй програми та операційну систему.</p></div>
+                </div>
+                <p class="more-link"><a href="guides.html">Усі 10 правил та алгоритми дій — у розділі «Пам'ятки» →</a></p>
+            </div>
+        </section>
+
+        <!-- ДЛЯ КОГО -->
+        <section class="section" id="audience">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Для кого платформа</span>
+                    <h2>Обери свій шлях</h2>
+                </div>
+                <div class="cards">
+                    <article class="card big">
+                        <div class="card-icon">🎓</div>
+                        <h3>Я учень</h3>
+                        <p>Пройди вхідну діагностику, опрацюй модулі, виконай завдання, спробуй себе в кіберлабораторії та перевір результат у підсумковому тесті. Працювати можна у власному темпі, без реєстрації.</p>
+                        <a class="card-link" href="learning.html">Почати навчання</a>
+                    </article>
+                    <article class="card big">
+                        <div class="card-icon">👩‍🏫</div>
+                        <h3>Я вчитель</h3>
+                        <p>Матеріали для уроків інформатики в 8–9 класах: опис методики, орієнтовне планування, картки практичних завдань, критерії оцінювання та рекомендації щодо використання сайту на уроці й вдома.</p>
+                        <a class="card-link" href="about.html#teacher">Матеріали для вчителя</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАКЛИК -->
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="cta">
+                    <div>
+                        <h2>Готовий дізнатися свій рівень?</h2>
+                        <p>Вхідна діагностика не впливає на оцінку. Вона потрібна, щоб ти побачив, як змінишся після навчання.</p>
+                    </div>
+                    <a href="testing.html#entry" class="main-button">Розпочати</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПИТАННЯ -->
+        <section class="section alt" id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Часті запитання</span>
+                    <h2>Коротко про сайт</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>Чи потрібна реєстрація?</summary>
+                        <p>Ні. Сайт не просить ім'я, пошту чи пароль. Твій прогрес зберігається тільки в браузері.</p>
+                    </details>
+                    <details>
+                        <summary>Куди потрапляють мої результати?</summary>
+                        <p>Нікуди. Вони залишаються на твоєму пристрої. Вчитель бачить їх лише тоді, коли ти сам їх покажеш.</p>
+                    </details>
+                    <details>
+                        <summary>Чи небезпечні симуляції в кіберлабораторії?</summary>
+                        <p>Ні. Це навчальні ситуації всередині сторінки. Вони не торкаються реальних акаунтів, не збирають даних і нічого не встановлюють на пристрій.</p>
+                    </details>
+                    <details>
+                        <summary>З чого почати?</summary>
+                        <p>З вхідної діагностики, а далі йди за маршрутом: навчання, практика, підсумковий тест.</p>
+                    </details>
+                    <details>
+                        <summary>Що робити, якщо мене обманули або мені погрожують в інтернеті?</summary>
+                        <p>Не відповідай і не сперечайся, зроби скриншоти, одразу розкажи дорослому, якому довіряєш, і звернися по допомогу: національна дитяча «гаряча лінія» 116 111 або кіберполіція.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Безпечна мережа</h3>
+                    <p>Навчальний вебресурс з інформаційної та кібербезпеки для учнів 8–9 класів. Створено як допоміжний ресурс до методики вивчення теми «Мережеві технології».</p>
+                </div>
+                <div>
+                    <h3>Розділи</h3>
+                    <ul>
+                        <li><a href="learning.html">Навчання</a></li>
+                        <li><a href="practice.html">Практикум</a></li>
+                        <li><a href="cyberlab.html">Кіберлабораторія</a></li>
+                        <li><a href="testing.html">Тестування</a></li>
+                        <li><a href="guides.html">Пам'ятки</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Потрібна допомога?</h3>
+                    <ul>
+                        <li>Національна дитяча «гаряча лінія»: <a href="tel:116111">116 111</a></li>
+                        <li>Кіберполіція: <a href="https://cyberpolice.gov.ua/" target="_blank" rel="noopener noreferrer">cyberpolice.gov.ua</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-bottom">© 2026 Безпечна мережа. Навчайся користуватися інтернетом безпечно.</p>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

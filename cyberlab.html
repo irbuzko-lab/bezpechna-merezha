@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Кіберлабораторія: інтерактивні ситуації та симуляції з кібербезпеки для учнів 8–9 класів.">
+    <title>Кіберлабораторія — Безпечна мережа</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">До основного вмісту</a>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Безпечна мережа</a>
+            <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+            <nav class="navigation" aria-label="Основна навігація">
+                <a href="index.html">Головна</a>
+                <a href="learning.html">Навчання</a>
+                <a href="practice.html">Практикум</a>
+                <a href="cyberlab.html" class="active">Кіберлабораторія</a>
+                <a href="testing.html">Тестування</a>
+                <a href="guides.html">Пам'ятки</a>
+                <a href="about.html">Про проєкт</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <span class="subtitle">Крок 3 маршруту</span>
+                <h1>Кіберлабораторія</h1>
+                <p>Інтерактивні ситуації й симуляції, де можна помилитися без наслідків і одразу зрозуміти, чому так. Кожен інтерактив пов’язаний із завданням Практикуму та модулем теорії.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="callout"><b>Правила лабораторії.</b> Дані вигадані; полів для реальних даних немає. Ти одразу бачиш пояснення «чому так», а наприкінці — підсумок і посилання на модуль теорії. Результат зберігається в цьому браузері й додається до статистики на Головній.</div>
+                <p class="hint">Пройдено інтерактивів: <b id="labCount">0 із 6</b></p>
+                <div class="task-grid" id="labGrid"></div>
+                <div id="labStage" hidden aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h3>Безпечна мережа</h3><p>Навчальний вебресурс з інформаційної та кібербезпеки для учнів 8–9 класів.</p></div>
+                <div><h3>Розділи</h3><ul><li><a href="learning.html">Навчання</a></li><li><a href="practice.html">Практикум</a></li><li><a href="cyberlab.html">Кіберлабораторія</a></li><li><a href="testing.html">Тестування</a></li><li><a href="guides.html">Пам'ятки</a></li></ul></div>
+                <div><h3>Потрібна допомога?</h3><ul><li>Національна дитяча «гаряча лінія»: <a href="tel:116111">116 111</a></li><li>Кіберполіція: <a href="https://cyberpolice.gov.ua/" target="_blank" rel="noopener noreferrer">cyberpolice.gov.ua</a></li></ul></div>
+            </div>
+            <p class="footer-bottom">© 2026 Безпечна мережа. Навчайся користуватися інтернетом безпечно.</p>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+    <script src="./js/cyberlab.js"></script>
+</body>
+</html>
